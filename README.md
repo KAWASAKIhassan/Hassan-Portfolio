@@ -1,40 +1,66 @@
-# Personal Portfolio Website
+# HASSAN.DEV – Personal Portfolio Website
 
 ## About
 
-A personal portfolio website built to introduce myself, showcase my projects, and provide contact information.
+A personal portfolio website built to introduce myself, showcase my skills and projects, and provide contact information.
 
 This project was created as part of Week 1 of the SkillMe Web Development Internship.
+
+## Live Demo
+
+[View Portfolio Website](https://kawasakihassan.github.io/Hassan-Portfolio/)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/KAWASAKIhassan/Hassan-Portfolio)
 
 ## Features
 
 - Personal introduction section.
 - About Me section.
+- Skills organized into categories.
 - Projects showcase with three project cards.
-- Contact information and social links.
-- Smooth navigation between sections.
-- Responsive layout.
+- Project preview images and external links.
+- Contact information and social media links.
+- Navigation between page sections.
+- Responsive layout for different screen sizes.
+- Interactive hover effects.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
+- Tailwind CSS
 - Flexbox
 - CSS Variables
+- Git & GitHub
 
 ## Project Structure
 
 ```text
 portfolio/
+├── images/
+│   ├── profile.png
+│   ├── gamestore.jpg
+│   ├── redstore.jpg
+│   └── profil.jpg
+├── src/
+│   └── input.css
 ├── index.html
 ├── style.css
-├── images/
+├── tailwind.css
+├── package.json
+├── package-lock.json
+├── .gitignore
 └── README.md
 ```
 
 ## Author
 
-**Hassan Abdu alhamed**
+**Hassan Mohammed**
+
+Junior Web Developer  
+Information Technology Student – Yemen University
 
 ## Internship
 
