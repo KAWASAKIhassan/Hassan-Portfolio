@@ -1124,3 +1124,210 @@ flex-basis: calc((100% - 12px) / 2);
     height: 180px;
   }
 }
+
+/*
+From Uiverse.io by PauloRFJ - https://uiverse.io/PauloRFJ/white-duck-45
+MIT License, Copyright (c) vinodjangid07 (Vinod Jangid), PauloRFJ (Paulo Roberto)
+*/
+
+/* Contact Social Card */
+.contact-social-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+  animation: contact-slide-in-top 0.7s ease-out both;
+}
+
+.contact-social-button {
+  width: 105px;
+  height: 105px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #181717;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.contact-social-icon {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+/* Email Hover */
+.contact-social-email:hover {
+  background-color: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(220, 38, 38, 0.2);
+}
+
+/* GitHub Hover */
+.contact-social-github:hover {
+  background-color: #181717;
+  border-color: #181717;
+  color: #ffffff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(24, 23, 23, 0.2);
+}
+
+/* LinkedIn Hover */
+.contact-social-linkedin:hover {
+  background-color: #0a66c2;
+  border-color: #0a66c2;
+  color: #ffffff;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(10, 102, 194, 0.2);
+}
+
+/* Icon Hover */
+.contact-social-button:hover .contact-social-icon {
+  transform: scale(1.15);
+}
+
+/* Active Effect */
+.contact-social-button:active {
+  transform: scale(0.92);
+}
+
+/* Keyboard Focus */
+.contact-social-button:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+/* Slide In Top Animation */
+@keyframes contact-slide-in-top {
+  from {
+    transform: translateY(-35px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .contact-social-card {
+    width: 100%;
+    gap: 8px;
+    padding: 9px;
+  }
+
+  .contact-social-button {
+    flex: 1;
+    min-width: 0;
+    height: 90px;
+    font-size: 12px;
+  }
+
+  .contact-social-icon {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .contact-social-card {
+    animation: none;
+  }
+
+  .contact-social-button,
+  .contact-social-icon {
+    transition: none;
+  }
+}
+/* Official Brand Colors */
+.contacts .contact-social-button {
+  color: #ffffff;
+  border: none;
+}
+
+/* Gmail */
+.contacts .contact-social-email {
+  background-color: #ea4335;
+  color: #ffffff;
+}
+
+/* GitHub */
+.contacts .contact-social-github {
+  background-color: #181717;
+  color: #ffffff;
+}
+
+/* LinkedIn */
+.contacts .contact-social-linkedin {
+  background-color: #0a66c2;
+  color: #ffffff;
+}
+
+/* Keep brand colors on hover */
+.contacts .contact-social-email:hover {
+  background-color: #d93025;
+  color: #ffffff;
+}
+
+.contacts .contact-social-github:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.contacts .contact-social-linkedin:hover {
+  background-color: #004182;
+  color: #ffffff;
+}
+/* Default State - White Background */
+.contacts .contact-social-button {
+  background-color: #ffffff;
+  color: #181717;
+  border: 1px solid #e2e8f0;
+}
+
+/* Gmail Hover */
+.contacts .contact-social-email:hover {
+  background-color: #ea4335;
+  border-color: #ea4335;
+  color: #ffffff;
+}
+
+/* GitHub Hover */
+.contacts .contact-social-github:hover {
+  background-color: #181717;
+  border-color: #181717;
+  color: #ffffff;
+}
+
+/* LinkedIn Hover */
+.contacts .contact-social-linkedin:hover {
+  background-color: #0a66c2;
+  border-color: #0a66c2;
+  color: #ffffff;
+}
