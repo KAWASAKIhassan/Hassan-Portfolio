@@ -17,7 +17,11 @@
   </head>
   <body>
     <header>
-      <p>Hassan Mohammed</p>
+      <!--
+From Uiverse.io by Kabak - https://uiverse.io/Kabak/unlucky-treefrog-77
+MIT License, Copyright (c) Kabak (Kabak)
+-->
+      <a href="#home" class="logo-button">Hassan Mohammed</a>
 
       <nav class="desktop-nav" aria-label="Main navigation">
         <ul>
@@ -29,21 +33,26 @@
         </ul>
       </nav>
 
-      <details class="mobile-menu">
-        <summary aria-label="Toggle navigation menu">
-          <span>Menu</span>
-          <span class="menu-icon" aria-hidden="true">☰</span>
-        </summary>
-        <nav aria-label="Mobile navigation">
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </details>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span>Menu</span>
+        <span class="menu-icon" aria-hidden="true">☰</span>
+      </button>
+
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main>
@@ -134,131 +143,24 @@
 
       <section id="projects" class="projects">
         <h2>My Projects</h2>
-        <div class="projects-container">
-          <article class="gamestorekawasaki">
-            <img
-              src="./images/gamestore.jpg"
-              alt="GameStoreKawasaki website preview"
-            />
-            <div class="project-content">
-              <h3>GameStoreKawasaki</h3>
-              <p>
-                An online gaming top-up store for PUBG Mobile and Free Fire,
-                featuring product listings, shopping cart, currency switching,
-                and WhatsApp ordering.
-              </p>
-              <div class="technecale-1">
-                <h6>React</h6>
-                <h6>Vite</h6>
-                <h6>JavaScript</h6>
-                <h6>CSS</h6>
-                <h6>LocalStorage</h6>
-              </div>
 
-              <div
-                class="flex flex-col bg-[#193f80] w-full max-w-64 mx-auto p-2 rounded-3xl gap-1"
-              >
-                <a
-                  class="special-link bg-[#225bc3] hover:bg-[#2564da] hover:scale-[1.065] hover:-translate-y-1.75 hover:rounded-[23px] hover:rounded-bl-none hover:rounded-br-none px-6 py-2 rounded-2xl rounded-bl-lg rounded-br-lg transition-all text-center text-[#d8e5f9] hover:text-[#a8c1f0] font-medium cursor-pointer"
-                  href="https://kawasakihassan.github.io/GameStoreKawasaki/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Visit Web
-                </a>
+        <!-- Project Filters -->
+        <div class="project-filters">
+          <button class="filter-btn active" type="button" data-filter="all">
+            All
+          </button>
 
-                <a
-                  class="special-link bg-[#5350c6] hover:bg-[#2564da] hover:scale-[1.065] hover:translate-y-1.75 hover:rounded-[23px] hover:rounded-tl-none hover:rounded-tr-none px-6 py-2 rounded-2xl rounded-tl-lg rounded-tr-lg transition-all text-center text-[#d8e5f9] hover:text-[#b3aaee] font-medium cursor-pointer"
-                  href="https://github.com/KAWASAKIhassan/GameStoreKawasaki"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub
-                </a>
-              </div>
-            </div>
-          </article>
+          <button class="filter-btn" type="button" data-filter="html-css">
+            HTML & CSS
+          </button>
 
-          <article class="redstore">
-            <img
-              src="./images/redstore.jpg"
-              alt="RedStoreHTML-CSS website preview"
-            />
-            <div class="project-content">
-              <h3>RedStoreHTML-CSS</h3>
-              <p>
-                A responsive e-commerce website built with HTML and CSS,
-                featuring a clean product layout and a modern shopping
-                interface.
-              </p>
-              <div class="technecale-2">
-                <h6>HTML</h6>
-                <h6>CSS</h6>
-              </div>
-
-              <div
-                class="flex flex-col bg-[#193f80] w-full max-w-64 mx-auto p-2 rounded-3xl gap-1"
-              >
-                <a
-                  class="special-link bg-[#225bc3] hover:bg-[#2564da] hover:scale-[1.065] hover:-translate-y-1.75 hover:rounded-[23px] hover:rounded-bl-none hover:rounded-br-none px-6 py-2 rounded-2xl rounded-bl-lg rounded-br-lg transition-all text-center text-[#d8e5f9] hover:text-[#a8c1f0] font-medium cursor-pointer"
-                  href="https://kawasakihassan.github.io/RedStoreHTML-CSS/index.html"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Visit Web
-                </a>
-
-                <a
-                  class="special-link bg-[#5350c6] hover:bg-[#2564da] hover:scale-[1.065] hover:translate-y-1.75 hover:rounded-[23px] hover:rounded-tl-none hover:rounded-tr-none px-6 py-2 rounded-2xl rounded-tl-lg rounded-tr-lg transition-all text-center text-[#d8e5f9] hover:text-[#b3aaee] font-medium cursor-pointer"
-                  href="https://github.com/KAWASAKIhassan/RedStoreHTML-CSS"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="hassan-portfolio">
-            <img
-              src="./images/profil.jpg"
-              alt="Hassan Portfolio website preview"
-            />
-            <div class="project-content">
-              <h3>Hassan Portfolio</h3>
-              <p>
-                A personal portfolio website built to showcase my skills,
-                projects, and background as a Junior Web Developer.
-              </p>
-              <div class="technecale-3">
-                <h6>HTML</h6>
-                <h6>CSS</h6>
-              </div>
-              <div
-                class="flex flex-col bg-[#193f80] w-full max-w-64 mx-auto p-2 rounded-3xl gap-1"
-              >
-                <a
-                  class="special-link bg-[#225bc3] hover:bg-[#2564da] hover:scale-[1.065] hover:-translate-y-1.75 hover:rounded-[23px] hover:rounded-bl-none hover:rounded-br-none px-6 py-2 rounded-2xl rounded-bl-lg rounded-br-lg transition-all text-center text-[#d8e5f9] hover:text-[#a8c1f0] font-medium cursor-pointer"
-                  href="https://kawasakihassan.github.io/Hassan-Portfolio/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Visit Web
-                </a>
-
-                <a
-                  class="special-link bg-[#5350c6] hover:bg-[#2564da] hover:scale-[1.065] hover:translate-y-1.75 hover:rounded-[23px] hover:rounded-tl-none hover:rounded-tr-none px-6 py-2 rounded-2xl rounded-tl-lg rounded-tr-lg transition-all text-center text-[#d8e5f9] hover:text-[#b3aaee] font-medium cursor-pointer"
-                  href="https://github.com/KAWASAKIhassan/Hassan-Portfolio"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub
-                </a>
-              </div>
-            </div>
-          </article>
+          <button class="filter-btn" type="button" data-filter="javascript">
+            JavaScript
+          </button>
         </div>
+
+        <!-- Projects will be generated using JavaScript -->
+        <div class="projects-container" id="projects-container"></div>
       </section>
 
       <section id="contact" class="contact">
@@ -382,5 +284,23 @@
         <p>&copy; 2026 Hassan Mohammed. All Rights Reserved.</p>
       </div>
     </footer>
+    <!--
+From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/afraid-falcon-17
+MIT License, Copyright (c) vinodjangid07 (Vinod Jangid)
+-->
+
+    <button
+      class="back-to-top-button"
+      id="back-to-top"
+      type="button"
+      aria-label="Back to top"
+    >
+      <svg class="back-to-top-icon" viewBox="0 0 384 512" aria-hidden="true">
+        <path
+          d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"
+        ></path>
+      </svg>
+    </button>
+    <script src="./script.js"></script>
   </body>
 </html>
